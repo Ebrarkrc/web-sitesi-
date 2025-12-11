@@ -1,0 +1,42 @@
+.hakkimda{
+    background-color: #f2f2f2;
+}
+
+.ayrac{
+    border:none;
+    border-top:3px solid #343a40;
+    max-width: 250px;
+    margin:25px auto;
+}
+.ibeyaz{
+    color:#343a40;
+    position: relative;
+    top: -50px;
+    font-size: 30px;
+    border:10px solid #f2f2f2;
+    background-color: #f2f2f2;
+}
+
+.igri{
+        color:#343a40;
+    position: relative;
+    top: -50px;
+    font-size: 30px;
+    border:10px solid #f2f2f2;
+    background-color: #f2f2f2;
+}
+.cizimlerim{
+    background-color: #f2f2f2;
+}
+
+.figure:hover{
+    opacity: 0.8;
+}
+.iletisim{
+    background-color: #f2f2f2;
+}
+.carousel-caption {
+  top: 30%; 
+  bottom: auto; 
+  transform: translateY(0);
+}
